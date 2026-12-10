@@ -165,7 +165,7 @@
     "rehype-raw": "^7.0.0",
     "remark-gfm": "^4.0.1",
     "three": "^0.187.0",
-    "ws": "8.22.1",
+    "ws": "8.23.2",
     "zod": "^3.25.76"
   },
   "devDependencies": {
